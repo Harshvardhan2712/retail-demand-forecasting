@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/kpicard.tsx","./src/components/overview.tsx","./src/components/productplanner.tsx","./src/components/shell.tsx","./src/components/statuspill.tsx","./src/components/whatif.tsx","./src/lib/data.ts"],"version":"5.9.3"}
